@@ -1,1 +1,1 @@
-Welcome to the WebEcoGIS wiki!
+Добро пожаловать в WebEcoGIS Wiki!
